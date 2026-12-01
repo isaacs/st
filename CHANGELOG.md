@@ -1,3 +1,10 @@
+## [4.0.15](https://github.com/isaacs/st/compare/v4.0.14...v4.0.15) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump @semantic-release/github ([#126](https://github.com/isaacs/st/issues/126)) ([6679c64](https://github.com/isaacs/st/commit/6679c640218bd5607e53f1ae18e6a49c58cc6479))
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#127](https://github.com/isaacs/st/issues/127)) ([70942c5](https://github.com/isaacs/st/commit/70942c5a716657c527fab67e5afdab874f1e4ec0))
+
 ## [4.0.14](https://github.com/isaacs/st/compare/v4.0.13...v4.0.14) (2026-11-23)
 
 ### Bug Fixes
