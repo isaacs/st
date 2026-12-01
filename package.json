@@ -36,7 +36,7 @@
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "eslint": "9.39.5",
     "neostandard": "^0.14.1",
-    "semantic-release": "^25.0.5",
+    "semantic-release": "^26.0.1",
     "typescript": "^7.0.2"
   },
   "scripts": {
